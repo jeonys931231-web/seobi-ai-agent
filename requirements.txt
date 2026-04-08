@@ -1,0 +1,6 @@
+streamlit
+google-generativeai
+gspread
+google-api-python-client
+pytz
+google-auth
